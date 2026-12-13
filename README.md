@@ -96,7 +96,7 @@ Stores customer order and transaction information.
 
 ## Tools & Technologies
 
-- **Database Management System:** [Add your DBMS]
+- **Database Management System:** PostgreSQL
 - **Query Language:** SQL
 - **Data Format:** CSV
 
